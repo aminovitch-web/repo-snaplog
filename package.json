@@ -1,0 +1,52 @@
+{
+  "name": "repo-snaplog",
+  "version": "1.0.0",
+  "description": "Snapshot & incremental change logger for repositories (full dump + batched updates).",
+  "type": "module",
+  "bin": {
+    "repo-snaplog": "bin/repo-snaplog.js"
+  },
+  "scripts": {
+    "dump:init": "node src/dump-init.js",
+    "dump:watch": "node src/dump-watch.js",
+    "start": "node src/dump-init.js && node src/dump-watch.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aminovitch-web/repo-snaplog.git"
+  },
+  "author": "aminovitch <amineparis97x@gmail.com>",
+  "license": "MIT",
+  "keywords": [
+    "snapshot",
+    "watch",
+    "dump",
+    "repo",
+    "log"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "boxen": "^7.1.1",
+    "chalk": "^5.6.2",
+    "fast-glob": "^3.3.3",
+    "figlet": "^1.9.3",
+    "fs-extra": "^11.3.2",
+    "gradient-string": "^2.0.2",
+    "picomatch": "^4.0.3"
+  },
+  "bugs": {
+    "url": "https://github.com/aminovitch-web/repo-snaplog/issues"
+  },
+  "homepage": "https://github.com/aminovitch-web/repo-snaplog#readme"
+}
